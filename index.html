@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Kanban Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1> Kanban Board</h1>
+
+<div class="board">
+
+  <!-- Column 1 -->
+  <div class="column" id="todo" ondragover="allowDrop(event)" ondrop="drop(event)">
+    <h2> To Do</h2>
+    <button onclick="addTask('todo')">+ Add Task</button>
+    <div class="task-list"></div>
+  </div>
+
+  <!-- Column 2 -->
+  <div class="column" id="doing" ondragover="allowDrop(event)" ondrop="drop(event)">
+    <h2> Doing</h2>
+    <button onclick="addTask('doing')">+ Add Task</button>
+    <div class="task-list"></div>
+  </div>
+
+  <!-- Column 3 -->
+  <div class="column" id="done" ondragover="allowDrop(event)" ondrop="drop(event)">
+    <h2>Done</h2>
+    <button onclick="addTask('done')">+ Add Task</button>
+    <div class="task-list"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
